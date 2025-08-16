@@ -1,0 +1,49 @@
+h1 {
+  text-align: center;
+}
+
+.btn:last-child {
+  margin-left: 20px;
+}
+
+h3 {
+  font-size: 1rem;
+  color: tomato;
+}
+
+.errorMessage {
+  color: tomato;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.noErrorMessage {
+  color: green;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.loader {
+  width: 40px;
+  height: 40px;
+  border: 8px solid transparent; /* прозрачный, чтобы не мешать цвету */
+  border-top: 8px solid #0d6efd; /* синий */
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px; /* чтобы не прыгала верстка */
+}
